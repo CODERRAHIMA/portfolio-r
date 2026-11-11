@@ -105,7 +105,7 @@ async function ProjectDetails({ params }) {
                                 className="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/80 px-6 py-3 text-xs sm:text-sm font-bold text-rose-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-rose-50"
                             >
                                 <Code2 className="h-4 w-4" />
-                                Source code
+                                Github Link
                                 <ArrowUpRight className="h-4 w-4" />
                             </a>
                         )}
@@ -157,16 +157,18 @@ async function ProjectDetails({ params }) {
                             {project.challenges?.length > 0 && (
                                 <section className="rounded-3xl border border-rose-200/70 bg-white/70 p-6 shadow-[0_8px_32px_rgba(159,18,57,0.04)] backdrop-blur-xl sm:p-8">
                                     <h2 className="mb-5 text-xl font-bold text-[#9F1239] sm:text-2xl">
-                                        Challenges &amp; solutions
+                                        Challenges faced
                                     </h2>
-                                    <div className="space-y-6">
-                                        {project.challenges.map(({ problem, solution }) => (
-                                            <div key={problem} className="space-y-2">
-                                                <h3 className="font-semibold text-slate-800">{problem}</h3>
-                                                <p className="leading-7 text-slate-600">{solution}</p>
-                                            </div>
+                                    <ul className="space-y-4">
+                                        {project.challenges.map((challenge) => (
+                                            <li
+                                                key={challenge}
+                                                className="border-l-2 border-rose-300 pl-4 leading-7 text-slate-600"
+                                            >
+                                                {challenge}
+                                            </li>
                                         ))}
-                                    </div>
+                                    </ul>
                                 </section>
                             )}
                         </div>
@@ -193,7 +195,7 @@ async function ProjectDetails({ params }) {
                                 <section className="rounded-3xl border border-rose-200/70 bg-white/70 p-6 shadow-[0_8px_32px_rgba(159,18,57,0.04)] backdrop-blur-xl">
                                     <h2 className="mb-5 flex items-center gap-2 text-lg font-bold text-[#9F1239]">
                                         <Lightbulb className="h-5 w-5" />
-                                        What&apos;s next
+                                        Future plans
                                     </h2>
                                     <ul className="space-y-4">
                                         {project.futureImprovements.map((improvement) => (

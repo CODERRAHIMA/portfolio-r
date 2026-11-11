@@ -1,7 +1,7 @@
 export const projectData = {
   projects: [
     {
-      slug: "bazardor-ecommerce",
+      slug: "bazar-dor",
       title: "🛒 বাজার দর · Bazar Dor",
       image: "/projects/bazardor.png",
       subtitle:
@@ -9,7 +9,7 @@ export const projectData = {
       shortDescription:
         "A Bengali market price dashboard to explore daily grocery prices, track price changes, and compare prices across markets in Bangladesh.",
       fullOverview:
-        "Bazar Dor helps users check current prices for everyday goods such as rice, lentils, oil, vegetables, fish, meat, eggs, and spices. The homepage groups products whose prices have gone up or down, then shows the full product list. Users can browse by category, sort category results by price, and open a product page for more detail. A product-detail page compares market-level minimum and maximum prices, identifies the markets with those values, shows an average for each market, and compares today’s price with yesterday’s. The interface is primarily in Bengali and formats prices and counts for the Bengali locale. The app also includes email/password registration and sign-in, Google and GitHub sign-in options, and a profile page where users can view account information, update their name, and sign out. Product and category data come from the external Programming Hero Bazar Dor API; Better Auth is configured with MongoDB for authentication data.",
+        "Bazar Dor is a Bengali-language web app for checking daily prices of everyday goods. Users can browse products by category, sort by price, and open a product page to compare minimum, maximum, and average prices across markets, along with today’s change from yesterday. It also supports email, Google, and GitHub sign-in with a profile page.",
       technologies: [
         "Next.js",
         "React",
@@ -45,23 +45,15 @@ export const projectData = {
         "Bengali-oriented presentation: The layout loads a Bengali font, and UI prices and counts use Bengali locale formatting.",
       ],
       challenges: [
-        {
-          problem:
-            "The product list, category listing, and product detail each need different data, and the detail view needs to turn market-level values into useful comparisons.",
-          solution:
-            "Separate API requests serve each view. The detail page derives average, minimum, and maximum values and names the corresponding markets. Category pages handle empty results with a not-found page. A worthwhile next step is to add explicit handling for failed HTTP responses, malformed data, and API timeouts.",
-        },
-        {
-          problem:
-            "Users need to understand price changes and compare products that use different units, such as kilograms, litres, dozens, or pieces.",
-          solution:
-            "Bengali labels and unit names are displayed with price-direction indicators, and values are formatted with the bn-BD locale.",
-        },
+        "Keeping email/password, Google, and GitHub sign-ins consistent with session state across protected pages like the profile.",
+        "Turning raw market-level API data into clear comparisons, such as the lowest, highest, and average price for each product.",
+        "Displaying Bengali text, prices, and counts correctly while handling products with different units like kg, litre, dozen, and piece.",
+        "Keeping product, category, and account screens easy to use on narrow mobile displays.",
       ],
       futureImprovements: [
         "Add search and filters for product name, category, market, and price range.",
         "Add market location selection so users can focus on nearby markets or a chosen division.",
-        "If the project is intended to become a commerce site, add a cart, checkout, and order flow; otherwise, keep the scope focused on price information and comparison.",
+        "Improve error handling for failed API responses, timeouts, and malformed data.",
       ],
     },
     {
@@ -72,7 +64,7 @@ export const projectData = {
       shortDescription:
         "Browse exercises, check instructions and training stats, then add up to five lifts to today's plan. Save other workouts for later; your plans stay in your browser.",
       fullOverview:
-        "Fit Log is a small, responsive fitness-planning web app built around a curated workout library. Visitors can browse exercises and open a detail page to see instructions, target muscle groups, equipment, difficulty, sets, reps, estimated duration, calories, and rating. From an exercise’s detail page, a user can add it to today’s plan or save it for later. The daily plan is capped at five workouts, and the app prevents duplicates in each list. On the My Plan page, users can switch between today’s plan and saved workouts, sort either list by duration, calories, or rating, and see totals for exercise count, minutes, and calories. Items in today’s plan can be marked done or removed; marking one done removes it from the current plan rather than recording it in a workout history. Workout data comes from an external API. The two personal lists are stored in the browser’s localStorage, so they persist across reloads on that browser but are not synced between devices or accounts. ",
+        "Fit Log is a responsive strength-training planner built around a curated workout library. Users can explore exercises with details like target muscles, equipment, sets, reps, and calories, then add them to a daily plan or save them for later. The My Plan page lets users sort lists, track totals, and mark workouts as done.",
       technologies: [
         "Next.js",
         "React",
@@ -104,23 +96,14 @@ export const projectData = {
         "Responsive UI and feedback: Tailwind and daisyUI classes support responsive layouts, while React Toastify reports actions such as adding, saving, or removing a workout.",
       ],
       challenges: [
-        {
-          problem:
-            "The app needs to restore a user’s daily and saved lists in the browser, but localStorage is unavailable during server rendering.",
-          solution:
-            "The shared provider reads storage in a client-side effect and uses an isLoaded flag to defer persistence until after the initial load. This helps avoid writing the initial empty state over stored data.",
-        },
-        {
-          problem:
-            "Users should not add the same exercise repeatedly, and today’s plan must not exceed five lifts.",
-          solution:
-            "The add-to-plan control checks for an existing workout and enforces the five-item limit before updating shared state; completion and removal actions update the relevant list.",
-        },
+        "Restoring the daily and saved workout lists from localStorage, which is not available during server rendering, without overwriting saved data with an empty state.",
+        "Preventing duplicate exercises in each list and enforcing the five-workout limit for today’s plan.",
+        "Sorting the plan and saved lists by duration, calories, or rating while keeping the totals accurate.",
       ],
       futureImprovements: [
         "Add search and filters for exercise name, muscle group, equipment, and difficulty.",
         "Provide accounts and cloud sync so plans are available across devices.",
-        "Add workout history and progress tracking; currently, marking a workout done removes it from today’s list rather than retaining a record.",
+        "Add workout history and progress tracking, since marking a workout as done currently removes it from today’s list without keeping a record.",
       ],
     },
     {
@@ -132,7 +115,7 @@ export const projectData = {
       shortDescription:
         "A modern web application that helps developers explore, compare, and choose technologies for building their ideal development stack.",
       fullOverview:
-        "The app helps developers explore options across areas such as frontend, backend, databases, programming languages, styling, DevOps, and tools. Technology information is loaded from a local JSON file and rendered as cards. A user can add technologies to a personal stack, see the selected items in a separate panel, remove individual items, or clear the whole selection. The interface is organized around a navigation bar, an introductory banner, the technology catalog and selected-stack panel, and a footer. The catalog layout adapts to different screen sizes using responsive utility classes. State for the selected stack is held by the catalog component and passed to its child components, keeping the cards and selection panel synchronized.",
+        "Dev Stack helps developers explore technologies across frontend, backend, databases, styling, DevOps, and tools. Technologies are shown as cards loaded from a JSON file, and users can add them to a personal stack, remove single items, or clear the whole selection. The interface is fully responsive and built with reusable React components.",
       technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "DaisyUI"],
       featured: true,
       category: "web application",
@@ -155,23 +138,14 @@ export const projectData = {
         "Lifted shared state: The selected-stack state is managed at the catalog level and passed down to cards and the selection panel, so those views stay in sync.",
       ],
       challenges: [
-        {
-          problem:
-            "Adding or removing a technology needs to update multiple parts of the interface consistently.",
-          solution:
-            "The selected-stack state is maintained in the parent Technologies component and passed to child components through props. This keeps the catalog cards and selection panel connected to the same state.",
-        },
-        {
-          problem:
-            "Listing each technology directly in the UI would make catalog changes cumbersome, and the page needs to account for the data-loading period.",
-          solution:
-            "Technology records are stored in JSON and rendered from the returned array. The app wraps the catalog in Suspense with a loading message while the data promise resolves.",
-        },
+        "Keeping the technology cards and the selected-stack panel in sync when a technology is added, removed, or cleared.",
+        "Structuring the app into reusable components (navigation, banner, catalog, selected-stack cards, footer) so the code stays easy to maintain.",
+        "Making the card catalog and selection panel responsive across mobile, tablet, and desktop screens.",
       ],
       futureImprovements: [
-        "Add a genuine comparison view for selected technologies, with criteria such as use cases, learning curve, and ecosystem.",
-        "Add search, category filters, sorting, and more detailed technology profiles.",
-        "Persist the selected stack in local storage, with options to save, name, or share stacks.",
+        "Add a real comparison view for selected technologies, with criteria like use cases, learning curve, and ecosystem.",
+        "Add search, category filters, and sorting for the technology catalog.",
+        "Save the selected stack in localStorage, with options to name, save, or share stacks.",
       ],
     },
   ],
