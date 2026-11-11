@@ -105,7 +105,7 @@ async function ProjectDetails({ params }) {
                                 className="inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/80 px-6 py-3 text-xs sm:text-sm font-bold text-rose-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-rose-50"
                             >
                                 <Code2 className="h-4 w-4" />
-                                Github Link
+                                GitHub Repository
                                 <ArrowUpRight className="h-4 w-4" />
                             </a>
                         )}
@@ -177,7 +177,7 @@ async function ProjectDetails({ params }) {
                         <aside className="space-y-6">
                             <section className="rounded-3xl border border-rose-200/70 bg-white/70 p-6 shadow-[0_8px_32px_rgba(159,18,57,0.04)] backdrop-blur-xl">
                                 <h2 className="mb-5 text-lg font-bold text-[#9F1239]">
-                                    Built with
+                                    Technology Stack
                                 </h2>
                                 <ul className="flex flex-wrap gap-2">
                                     {project.technologies.map((technology) => (
@@ -195,7 +195,7 @@ async function ProjectDetails({ params }) {
                                 <section className="rounded-3xl border border-rose-200/70 bg-white/70 p-6 shadow-[0_8px_32px_rgba(159,18,57,0.04)] backdrop-blur-xl">
                                     <h2 className="mb-5 flex items-center gap-2 text-lg font-bold text-[#9F1239]">
                                         <Lightbulb className="h-5 w-5" />
-                                        Future plans
+                                        Potential Improvements
                                     </h2>
                                     <ul className="space-y-4">
                                         {project.futureImprovements.map((improvement) => (

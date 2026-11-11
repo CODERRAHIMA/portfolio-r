@@ -111,7 +111,7 @@ export const projectData = {
       title: "Dev Stack",
       image: "/projects/devstack.png",
       subtitle:
-        "Explore, compare, and assemble the technologies for your next project.",
+        "Explore and assemble the technologies for your next project.",
       shortDescription:
         "A modern web application that helps developers explore, compare, and choose technologies for building their ideal development stack.",
       fullOverview:
@@ -128,9 +128,9 @@ export const projectData = {
       demoUrl: "https://dev-stack-1630.netlify.app/",
       githubUrl: "https://github.com/CODERRAHIMA/A5-Dev-Stack",
       keyFeatures: [
-        "🧩 Explore technologies by category and compare different technologies",
-        "🛠️ Build a personalized development stack",
-        "📱 Fully responsive and modern UI",
+        "🧩 Explore technologies by category.",
+        "🛠️ Build a personalized development stack.",
+        "📱 Fully responsive and modern UI.",
       ],
       technicalHighlights: [
         "Component-based design: Navigation, banner, catalog cards, selected-stack cards, and footer are separated into reusable React components.",
