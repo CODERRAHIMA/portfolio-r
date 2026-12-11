@@ -61,16 +61,14 @@ export const Hero = () => {
                 </span>
               </h1>
 
-
-
               <div className="min-h-[40px] mt-2">
                 <TypeAnimation
                   sequence={[
                     "Full Stack Developer",
                     2000,
-                    "Frontend Specialist",
+                    "MERN | Next.js | TypeScript",
                     2000,
-                    "MERN Stack Developer",
+                    "Junior Software Engineer",
                     2000,
                   ]}
                   wrapper="span"

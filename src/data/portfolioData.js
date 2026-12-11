@@ -1,11 +1,11 @@
 export const portfolioData = {
   personalInfo: {
     name: "Rahima",
-    roleTitle: "Frontend Developer",
+    roleTitle: "Full Stack Developer",
     academicStatus: "4th-Year Computer Science Student",
-    statusBadge: "Available for new opportunities",
+    statusBadge: "Open to Remote Junior & Entry-Level Roles",
     compellingHeadline:
-      "Building scalable, responsive, and user-focused web applications with modern frontend technologies.",
+      "Building clean, scalable full stack apps with Next.js and TypeScript, featuring payments and role-based access.",
     shortBio:
       "A passionate 4th-year Computer Science undergraduate dedicated to crafting delightful, responsive, and pixel-precise user interfaces using React, Next.js, and modern CSS.",
     detailedAbout: [

@@ -92,12 +92,12 @@ export const About = () => {
 
 
                         <p className="text-slate-700 leading-8 text-[15px] md:text-md mb-2 md:mb-1">
-                            Currently, I am a final-year Computer Science undergraduate student with hands-on expertise in Frontend Development.
+                            Currently, I am a final-year Computer Science undergraduate student with hands-on experience in Full Stack Web Development.
                         </p>
 
                         <p className="text-slate-700 leading-8 text-[15px] md:text-md mb-2 md:mb-1">
-                            I am actively learning and improving my skills in Full Stack Web Development, while building projects and strengthening my understanding of modern web technologies. Also, I actively practice Data Structures & Basic Algorithms and Problem Solving to strengthen my programming and logical thinking.
-                            <br />My goal is to become proficient in MERN Stack Development and build scalable, user-focused web applications with clean and maintainable code.
+                            I build modern web applications with Next.js, TypeScript, Node.js, and MongoDB, featuring secure authentication, role-based dashboards, and online payments. Also, I actively practice Data Structures & Algorithms and Problem Solving to strengthen my programming and logical thinking.
+                            <br />My goal is to build scalable, user-focused web applications with clean and maintainable code while growing as a software engineer in a collaborative team.
                         </p>
 
                         <p className="text-slate-700 leading-8 text-[15px] md:text-md mb-2 md:mb-1">
